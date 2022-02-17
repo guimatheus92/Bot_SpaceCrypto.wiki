@@ -22,7 +22,7 @@ In order to download, just click in `Download ZIP` as image below:
 
 ![DownloadRepo](https://github.com/guimatheus92/Bot_SpaceCrypto/blob/main/static/img/readme/github-download-zip.gif)
 
-After downloaded, go to the folder where you download this file and unzip. After unzip, edit the path from the folder by adding `cmd` plus the path and hit `Enter` button on keyboard, with that way you can access the prompt inside the folder already.  
+After downloaded, go to the folder where you download this file and **unzip**. After unzip, edit the path from the folder by adding `cmd` plus the path and hit `Enter` button on keyboard, with that way you can access the prompt inside the folder already.  
 
 Example: `cmd C:\Users\Administrador\Documents\GitHub\Bot_SpaceCrypto`
 
@@ -30,6 +30,8 @@ Example: `cmd C:\Users\Administrador\Documents\GitHub\Bot_SpaceCrypto`
 
 Or you can also open your prompt, type `cd` + your path to the folder and hit `Enter` button.  
 Example: `cd C:\Users\Administrador\Documents\GitHub\Bot_SpaceCrypto`
+
+### **Remember! The path to the folder must be where the files are.**
 
 After that, type the command `pip install -r requirements.txt` in the prompt, and you'll be able to install the necessary libraries to run this bot.
 
